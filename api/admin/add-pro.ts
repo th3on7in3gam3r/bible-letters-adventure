@@ -17,8 +17,8 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   const { userId, plan = 'pro', adminKey } = req.query;
 
   // Simple admin key check (you can set this in Vercel env vars)
-  const ADMIN_KEY = process.env.ADMIN_KEY || 'bible-admin-2024';
-  if (adminKey !== ADMIN_KEY) {
+  const ADMIN_KEY = process.env.ADMIN_KEY;
+  if (!ADMIN_KEY || adminKey !== ADMIN_KEY) {
     return res.status(403).json({ error: 'Unauthorized - Invalid admin key' });
   }
 

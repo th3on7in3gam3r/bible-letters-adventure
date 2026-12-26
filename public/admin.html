@@ -217,7 +217,7 @@
           type="password" 
           id="adminKey" 
           placeholder="Enter admin key" 
-          value="bible-admin-2024"
+          value=""
           required
         >
 
@@ -244,7 +244,7 @@
   </div>
 
   <script>
-    let currentAdminKey = 'bible-admin-2024';
+    let currentAdminKey = '';
 
     function switchTab(tab) {
       document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
@@ -261,6 +261,7 @@
     }
 
     async function loadUsers() {
+      currentAdminKey = document.getElementById('adminKey').value.trim();
       const usersList = document.getElementById('usersList');
       usersList.innerHTML = '<div class="loading">⏳ Loading users...</div>';
 

@@ -40,7 +40,7 @@ You need to add the Turso credentials to your Vercel project so the API can conn
 
    **Variable 2:**
    - **Name:** `TURSO_AUTH_TOKEN`
-   - **Value:** `eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJhIjoicnciLCJpYXQiOjE3NzY3MTYyNDAsImlkIjoiMDE5ZGFjODktYzQwMS03ZDgxLWIyYzYtZWQ2YWVkN2NjMzNjIiwicmlkIjoiMmU5OTNhYzYtZGY0OC00YjI5LTgwYTUtYjQ4ZjViNWFiYjRiIn0._RW-zsX575l_8SoWwikm2d42zBCz3WzTmJ3joLo18XHIUuTKtArfsjDo_tzcfIUaZLB7wYgiCjd9U-yTgHGABA`
+   - **Value:** `YOUR_TURSO_AUTH_TOKEN`
    - **Environment:** Production, Preview, Development (select all)
 
 3. **Save the variables**

@@ -19,7 +19,7 @@ https://vercel.com/jerlessm-5552s-projects/bibleletteradventures/settings/enviro
 **Find:** `TURSO_AUTH_TOKEN`
 **Change to:** 
 ```
-eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJhIjoicnciLCJpYXQiOjE3NzY3OTY3NzUsImlkIjoiMDE5ZDAyMTItMzIwMS03M2I5LTllYzMtMTNhNjJkODlhZmNhIiwicmlkIjoiMTMyODNiY2ItNDJiNi00ZDIwLWFiYjItNWQzNzZlMTYxNWQ0In0.vRkYOb5O3bbolVQBcyWJLrQcX68kG1jZaoFd-zV1jsDrT_dG6ryh8b6luD2VjDu2sOqe-klnW3-P6v6htUfnDg
+YOUR_TURSO_AUTH_TOKEN
 ```
 
 ### 4. Save Changes

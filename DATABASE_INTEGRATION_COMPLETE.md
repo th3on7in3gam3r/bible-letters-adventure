@@ -98,7 +98,7 @@ You need to add these environment variables in Vercel:
 2. Add:
    - `VITE_CLERK_PUBLISHABLE_KEY` = (get from biblefunland Vercel or Clerk dashboard)
    - `TURSO_DATABASE_URL` = `libsql://mindshiftplus-th3on7in3gam3r.aws-us-east-1.turso.io`
-   - `TURSO_AUTH_TOKEN` = `eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJhIjoicnciLCJpYXQiOjE3NzY3OTY3NzUsImlkIjoiMDE5ZDAyMTItMzIwMS03M2I5LTllYzMtMTNhNjJkODlhZmNhIiwicmlkIjoiMTMyODNiY2ItNDJiNi00ZDIwLWFiYjItNWQzNzZlMTYxNWQ0In0.vRkYOb5O3bbolVQBcyWJLrQcX68kG1jZaoFd-zV1jsDrT_dG6ryh8b6luD2VjDu2sOqe-klnW3-P6v6htUfnDg`
+   - `TURSO_AUTH_TOKEN` = `YOUR_TURSO_AUTH_TOKEN`
 
 3. Redeploy
 
